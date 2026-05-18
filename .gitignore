@@ -1,0 +1,11 @@
+.DS_Store
+.next/
+.next.*/
+node_modules/
+.venv/
+
+data/generated/*.jsonl
+data/generated/*.json
+data/generated/cases/
+
+.env
